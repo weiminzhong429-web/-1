@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.ShangpinxinxiDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.ShangpinxinxiEntity" id="shangpinxinxiMap">
+        <result property="dianpumingcheng" column="dianpumingcheng"/>
+        <result property="shangpinmingcheng" column="shangpinmingcheng"/>
+        <result property="pinpai" column="pinpai"/>
+        <result property="shangpinleixing" column="shangpinleixing"/>
+        <result property="xinghao" column="xinghao"/>
+        <result property="yanse" column="yanse"/>
+        <result property="daxiao" column="daxiao"/>
+        <result property="zhongliang" column="zhongliang"/>
+        <result property="xuhang" column="xuhang"/>
+        <result property="guige" column="guige"/>
+        <result property="dianchishuliang" column="dianchishuliang"/>
+        <result property="tupian" column="tupian"/>
+        <result property="shipin" column="shipin"/>
+        <result property="shangjiazhanghao" column="shangjiazhanghao"/>
+        <result property="shangjiaxingming" column="shangjiaxingming"/>
+        <result property="onelimittimes" column="onelimittimes"/>
+        <result property="alllimittimes" column="alllimittimes"/>
+        <result property="price" column="price"/>
+        <result property="zulinguize" column="zulinguize"/>
+        <result property="yajinjine" column="yajinjine"/>
+        <result property="zujin" column="zujin"/>
+        <result property="clicktime" column="clicktime"/>
+        <result property="onshelves" column="onshelves"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.ShangpinxinxiVO" >
+		SELECT * FROM shangpinxinxi  shangpinxinxi         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.ShangpinxinxiVO" >
+		SELECT  shangpinxinxi.* FROM shangpinxinxi  shangpinxinxi 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.ShangpinxinxiView" >
+
+		SELECT  shangpinxinxi.* FROM shangpinxinxi  shangpinxinxi 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.ShangpinxinxiView" >
+		SELECT * FROM shangpinxinxi  shangpinxinxi <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

@@ -1,0 +1,207 @@
+.register {
+  background: url(http://codegen.caihongy.cn/20251021/4f136acc726e441284f248924851bd50.jpg) no-repeat center center / cover;
+  
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0 20px 0;
+  background-attachment: fixed;
+
+  /* 文本框 高度变量 */
+  --ab-input-height-: 44px;
+
+  /* 表单盒子 */
+  .registerform {}
+
+  /* 媒体查询 */
+  @media screen and (max-width: 768px) {
+    .registerform {
+      width: 100%;
+    }
+  }
+
+  /* 表单盒子：二级 */
+  .registerform-wrapper {
+    width: 600px;
+    height: auto;
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: inset 0px 0px 0px 0px #fff;
+    border-radius: 0px;
+    border: 0px solid var(--btn2-bg-color-);
+    padding: 20px 60px 50px 10px;
+    border-top: 10px solid var(--btn-bg-color-);
+    border: 10px solid #FFCC7050;
+    font-size: 16px;
+  }
+
+  /* 表单项 */
+  .el-form-item {
+    border-radius: 10px;
+    padding: 0px;
+    margin: 0 auto 20px auto;
+    height: auto;
+  }
+
+  /* 标签 */
+  .el-form-item__label {
+    color: #333;
+    width: 120px;
+    height: var(--ab-input-height-);
+    line-height: var(--ab-input-height-);
+    font-size: inherit;
+  }
+
+  /* 提示语 */
+  .el-select__placeholder,
+  .el-input__inner::placeholder {
+    color: #606266;
+  }
+
+  /* 通用输入框 */
+  .el-form-item__content {
+    line-height: var(--ab-input-height-);
+    font-size: inherit;
+  }
+
+  /* 文本框 */
+  .el-input {
+    --el-input-height: var(--ab-input-height-);
+    --el-input-focus-border-color: var(--btn-bg-color-);
+    font-size: inherit;
+  }
+
+  /* 多文本 */
+  .el-textarea {
+    --el-input-focus-border-color: var(--btn-bg-color-);
+    font-size: inherit;  
+  }
+  
+  /* 选择框 */
+  .el-select {
+    --el-color-primary: var(--btn-bg-color-);
+    font-size: inherit;
+  }
+
+  /* 下拉 */
+  .el-select__wrapper {
+    line-height: var(--ab-input-height-);
+    height: var(--ab-input-height-);
+    font-size: inherit;
+  }
+
+  /* 文本和密码 */
+  .el-input__inner {}
+
+  /* 密码的清除和眼睛图标 */
+  .el-input .el-input__clear,
+  .el-input .el-input__password {}
+
+  /* 文件 */
+  .yyfile {
+    .el-upload-list__item-name {
+      color: #bbb4b4;
+    }
+  }
+
+/* 开关 */
+ .el-switch{
+    font-size: inherit;
+ }
+ .el-switch.is-checked .el-switch__core {
+    background-color: var(--btn-bg-color-);
+    border-color: var(--btn-bg-color-);
+}
+ .el-switch__core{
+    min-height: 40px;
+    line-height: 45px;
+    padding: 0 15px 0 10px;
+   }
+   .el-switch__core .el-switch__inner{
+     padding: 0 15px 0 10px;
+   }
+   .el-switch__core .el-switch__inner .is-text{
+    font-size: inherit;
+  }
+  .el-switch__action{
+   left: calc(100% - 22px) !important;
+  }
+
+  /* 图片 */
+  .el-upload-list--picture-card {
+    --el-upload-list-picture-card-size: 80px;
+  }
+
+  .el-upload--picture-card {
+    --el-upload-picture-card-size: 80px;
+  }
+
+  /* 人脸识别 */
+  .face-form-item {
+    display: flex;
+
+    img {
+      width: 102px;
+      height: 102px;
+      overflow: hidden;
+      border-radius: 8px;
+      position: relative;
+      display: inline-block;
+      border: 1px solid #d9d9d9;
+    }
+    .face-btn{
+      font-size: inherit;
+      margin-left: 10px;
+    }
+  }
+
+  /* 邮箱注册 */
+  .el-statistic__content {
+    font-size: 14px;
+  }
+
+  /* 按钮总盒子 */
+  .btn-wrapper {
+    padding: 0 0px 20px 120px;
+    display: block;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align:center;
+  }
+
+  /* 注册按钮 */
+  .register-btn {
+    border: 0px solid transparent;
+    border-radius: 4px;
+    padding: 4px 15px;
+    margin: 0 auto;
+    width: 100%;
+    font-size: 22px;
+    height: 45px;
+    color: var(--btn-font-color-);
+    background: linear-gradient(90deg, #4158D0, #C850C0, #FFCC70);
+
+    &:hover {
+      color: var(--btn-font-hover-color-);
+    }
+  }
+
+  /* 登录按钮 */
+  .login-btn {
+    display: block;
+    width: 100%;
+    line-height: 40px;
+    height: 40px;
+    border:0;
+    text-align: right;
+    color: #666;
+    background: none;
+    font-size: inherit;
+
+    &:hover {
+      color: var(--btn-bg-color-);
+      background: none;
+    }
+  }
+}

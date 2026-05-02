@@ -1,0 +1,210 @@
+/* 定义全局主题变量 */
+:root {
+
+  /* 主色 */
+  --btn-bg-color-: #C850C0;
+  --btn-bg-hover-color-: #b23daa;
+  --btn-font-color-: #FFF;
+  --btn-font-hover-color-: #FFF;
+
+  /* 副色 */
+  --btn2-bg-color-: #FFCC70;
+  --btn2-bg-hover-color-: #e3b158;
+  --btn2-font-color-: #FFF;
+  --btn2-font-hover-color-: #FFF;
+}
+
+.login {
+  background: url(http://codegen.caihongy.cn/20251021/4f136acc726e441284f248924851bd50.jpg) no-repeat center center / cover;
+
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+
+  /* 自定义输入框高度 */
+  --ab-input-height: 44px;
+
+  /* 表单盒子 */
+  .loginform {}
+
+  /* 媒体查询 */
+  @media screen and (max-width: 768px) {
+    .loginform {
+      width: 100%;
+    }
+  }
+
+  /* 表单盒子：二级 */
+  .loginform-wrapper {
+    width: 600px;
+    height: auto;
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: inset 0px 0px 0px 0px #fff;
+    border-radius: 0px;
+    border: 0px solid var(--btn2-bg-color-);
+    padding: 20px 60px 50px;
+    border-top: 10px solid var(--btn-bg-color-);
+    border: 10px solid #FFCC7050;
+    font-size: 16px;
+  }
+
+  .title-tip {
+    background-color: #F1D36D;
+    height: 92px;
+    line-height: 92px;
+    text-align: center;
+    color: #0D1818;
+    font-weight: 600;
+    font-size: 24px;
+    letter-spacing: 2px;
+  }
+
+  /* 表单项 */
+  .el-form-item {
+    border-radius: 10px;
+    padding: 0;
+    margin: 0 auto 30px auto;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    --font-size: inherit;
+  }
+
+  /* 标签 */
+  .el-form-item__label {
+    display: none;
+    color: #fff;
+  }
+
+  /* 提示语 */
+  .el-select__placeholder,
+  .el-input__inner::placeholder {
+    color: #C3C7CC;
+  }
+
+  /* 文本框 */
+  .el-input {
+    --el-input-height: var(--ab-input-height);
+    font-size: inherit;
+  }
+
+  .el-input__wrapper {}
+
+  /* 下拉 */
+  .el-select__wrapper {
+    line-height: var(--ab-input-height);
+    height: var(--ab-input-height);
+    box-shadow: inset 0px 3px 6px 1px rgba(0, 0, 0, 0.16);
+  }
+
+  /* 用户类型 */
+  .el-radio-group {
+    font-size: inherit;
+  }
+
+  .el-radio-button__inner {
+    font-size: inherit;
+  }
+
+  .el-radio-button__inner:hover {
+    color: var(--btn2-bg-color-)
+  }
+
+  .el-radio-button.is-active .el-radio-button__original-radio:not(:disabled)+.el-radio-button__inner {
+    background-color: var(--btn2-bg-color-);
+    border-color: var(--btn2-bg-color-);
+    box-shadow: -1px 0 0 0 var(--btn2-bg-color-);
+    color: #fff;
+  }
+
+  /* 验证码 */
+  .code {
+    .el-form-item__content {
+      flex-wrap: nowrap;
+      font-size: inherit
+    }
+
+    .code-box {
+      height: var(--ab-input-height);
+      cursor: pointer;
+      margin: 0 0 0 10px;
+      display: flex;
+      border-radius: 6px;
+      flex: 0 0 auto;
+      background: var(--btn2-bg-color-);
+      width: 120px;
+      justify-content: center;
+      align-items: center;
+      user-select: none;
+      gap: 4px;
+    }
+
+  }
+
+  /* 注册按钮盒子 */
+  .register-box {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .register-box .el-button {
+    background: #fff;
+    color: #333;
+    border: 0px solid #ddd;
+    font-size: inherit;
+  }
+
+  .register-box .el-button:hover {
+    background: var(--btn2-bg-color-);
+    color: #fff;
+    border: 0px solid var(--btn2-bg-color-);
+  }
+
+  /* 登录按钮 */
+  .login-btn {
+
+  }
+
+  /* 人脸按钮 */
+  .face-btn {
+    background: #fff;
+    color: #333;
+    border: 0px solid #ddd;
+    font-size: inherit;
+  }
+
+  .face-btn:hover {
+    background: var(--btn2-bg-color-) !important;
+    color: #fff;
+    border: 0px solid var(--btn2-bg-color-);
+  }
+
+  /* 忘记密码 */
+  .forget-btn {
+    float: right;
+    font-size: inherit;
+  }
+}
+
+/* 个人中心 我的收藏 */
+.storeup-page {
+  max-width: none !important;
+  margin: 0 auto !important;
+  padding: 0 10% 30px !important;
+}
+
+/* 个人中心 其他页面 */
+.exam-page {
+  margin: 0 10% !important;
+}
+
+/* 留言板 */
+.messages-page {
+  padding: 0 10%;
+}

@@ -1,0 +1,109 @@
+/* 1. 页面容器 */
+.list-page {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0px 10%;
+  font-size: 16px;
+  
+  .list-box {
+    padding-top: 30px;
+    width: 100%;
+    display: flex;
+    gap: 30px;
+  }
+
+  .left {
+    flex: auto;
+    width: 0;
+  }
+
+  .right {
+    flex: none;
+    width: 330px;
+  }
+
+}
+
+/* 搜索 */
+.search-wrapper {
+  background:none;
+  padding: 12px 10px 0 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  text-align: center;
+
+  .el-form-item {
+    margin-bottom: 12px;
+  }
+.el-form-item__content{
+    font-size: inherit;   
+  }
+
+  .el-form-item__label{
+    font-size: inherit;
+    line-height: 40px; 
+  }
+.el-form--inline .el-form-item {
+    margin-right: 10px;
+
+}
+  /* 文本框宽度 */
+  .el-input {
+    font-size: inherit;
+    --el-input-width: 160px;
+    --el-input-height: 40px;
+  }
+  /* 单选框宽度 */
+  .el-select {
+    --el-select-width: 160px;
+    --el-select-height: 40px;
+  }
+  .el-select__wrapper {
+    background-color: var(--el-fill-color-blank);
+    border-radius: var(--el-border-radius-base);
+    box-shadow: 0 0 0 1px var(--el-border-color) inset;
+    font-size: inherit;
+    gap: 6px;
+    line-height: 40px;
+    min-height: 40px;
+    padding: 0px 12px;
+
+}
+  .el-date-editor.el-input, .el-date-editor.el-input__wrapper {
+    width: 180px;
+}
+
+  /* 搜索按钮 */
+  .searchbtn {
+    .el-button {
+      font-size: inherit;
+      height: 40px; 
+      line-height: 40px; 
+      background: var(--btn-bg-color-);
+      color: var(--btn-font-color-);
+      border:0;
+      padding: 0 20px;
+
+      &:hover {
+        background: var(--btn-bg-hover-color-);
+        color: var(--btn-font-hover-color-);
+      }
+    }
+  }
+}
+
+/* 分页 */
+.pagination {
+
+  width: 100%;
+  margin-top: 10px;
+
+  /* 按钮的背景颜色 */
+  .el-pagination {
+    --el-pagination-button-bg-color: #fff;
+  }
+
+  .el-pagination.is-background .el-pager li.is-active {
+    background-color: var(--btn-bg-color-);
+  }
+}

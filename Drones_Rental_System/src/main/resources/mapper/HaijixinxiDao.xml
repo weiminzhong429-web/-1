@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yb.dao.HaijixinxiDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.yb.entity.HaijixinxiEntity" id="haijixinxiMap">
+        <result property="dianpumingcheng" column="dianpumingcheng"/>
+        <result property="shangpinmingcheng" column="shangpinmingcheng"/>
+        <result property="pinpai" column="pinpai"/>
+        <result property="shangpinleixing" column="shangpinleixing"/>
+        <result property="xinghao" column="xinghao"/>
+        <result property="yanse" column="yanse"/>
+        <result property="daxiao" column="daxiao"/>
+        <result property="zhongliang" column="zhongliang"/>
+        <result property="xuhang" column="xuhang"/>
+        <result property="guige" column="guige"/>
+        <result property="dianchishuliang" column="dianchishuliang"/>
+        <result property="tupian" column="tupian"/>
+        <result property="shangjiazhanghao" column="shangjiazhanghao"/>
+        <result property="shangjiaxingming" column="shangjiaxingming"/>
+        <result property="yajinjine" column="yajinjine"/>
+        <result property="zujin" column="zujin"/>
+        <result property="zhanghao" column="zhanghao"/>
+        <result property="xingming" column="xingming"/>
+        <result property="shiyongmude" column="shiyongmude"/>
+        <result property="zulinshuliang" column="zulinshuliang"/>
+        <result property="qujishijian" column="qujishijian"/>
+        <result property="haijishijian" column="haijishijian"/>
+        <result property="zulinshizhang" column="zulinshizhang"/>
+        <result property="zongjia" column="zongjia"/>
+        <result property="crossuserid" column="crossuserid"/>
+        <result property="crossrefid" column="crossrefid"/>
+        <result property="ispay" column="ispay"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.yb.entity.vo.HaijixinxiVO" >
+		SELECT * FROM haijixinxi  haijixinxi         
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.yb.entity.vo.HaijixinxiVO" >
+		SELECT  haijixinxi.* FROM haijixinxi  haijixinxi 	
+ 		<where>${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.yb.entity.view.HaijixinxiView" >
+
+		SELECT  haijixinxi.* FROM haijixinxi  haijixinxi 	        
+        <where>${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.yb.entity.view.HaijixinxiView" >
+		SELECT * FROM haijixinxi  haijixinxi <where>${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
